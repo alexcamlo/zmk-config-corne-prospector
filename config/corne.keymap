@@ -307,14 +307,14 @@
 
         system_layer {
             // -----------------------------------------------------------------------------------------
-            // | Boot  | DBoot |  ___  |  ___  | Shot4 |  ___  |   |  USB  |  BLE  | Caps  |  F10  | DBoot | Boot  |
+            // | Boot  | DBoot |  F2   |  ___  | Shot4 |  ___  |   |  USB  |  BLE  | Caps  |  F10  | DBoot | Boot  |
             // | Reset |  ___  |  ___  |  ___  |  ___  |  ___  |   |  ___  |  ___  |  ___  |  ___  |  ___  | Reset |
             // | Tog0  |  ___  |  ___  |  ___  |  ___  |  ___  |   |  ___  |  ___  |  ___  |  ___  | Tog1  | Tog5  |
             //                         |  ___  |  ___  |  ___  |   |  ___  |  ___  |  ___  |
 
             display-name = "System";
             bindings = <
-&bootloader  &dongle_boot  &trans  &trans  &kp LC(LS(LG(N4)))  &trans    &out OUT_USB  &out OUT_BLE  &kp CAPSLOCK  &kp F10  &dongle_boot  &bootloader
+&bootloader  &dongle_boot  &kp F2  &trans  &kp LC(LS(LG(N4)))  &trans    &out OUT_USB  &out OUT_BLE  &kp CAPSLOCK  &kp F10  &dongle_boot  &bootloader
 &sys_reset   &trans        &trans  &trans  &trans              &trans    &trans        &trans        &trans        &trans   &trans        &sys_reset
 &tog 0       &trans        &trans  &trans  &trans              &trans    &trans        &trans        &trans        &trans   &tog 1        &tog 5
                                    &trans  &trans              &trans    &trans        &trans        &trans
